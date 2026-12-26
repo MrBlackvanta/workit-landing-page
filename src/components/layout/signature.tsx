@@ -6,7 +6,7 @@ export default function Signature() {
         href="https://www.linkedin.com/in/abdelrhman-vanta/"
         target="_blank"
         rel="noopener noreferrer"
-        className="text-dark-purple underline underline-offset-2"
+        className="text-dark-purple underline underline-offset-2 outline-offset-0"
       >
         Abdelrhman Abdelaal
       </a>
