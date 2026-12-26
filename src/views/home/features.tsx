@@ -1,5 +1,5 @@
+import SectionCurve from "@/components/section-curve";
 import { FEATURES, SITE_NAME } from "@/data";
-import SectionCurve from "./section-curve";
 
 export default function Features() {
   return (

@@ -1,7 +1,7 @@
 import hero2x from "@/assets/images/hero-2x.webp";
 import hero from "@/assets/images/hero.webp";
+import SectionCurve from "@/components/section-curve";
 import { SITE_NAME } from "@/data";
-import SectionCurve from "./section-curve";
 
 export default function Hero() {
   return (
