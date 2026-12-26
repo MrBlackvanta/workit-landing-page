@@ -80,6 +80,34 @@
   --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
 }
 
+@utility v-container {
+  @apply mx-auto box-content max-w-280 px-5 md:px-11;
+}
+
+@utility v-on-dark {
+  --focus-ring: var(--color-neon-green);
+  @apply text-white;
+}
+
+@utility v-button {
+  @apply border-2 border-neon-green bg-neon-green px-7.5 py-2.5 text-button-sm text-dark-purple hover:bg-dark-purple hover:text-neon-green md:text-button;
+}
+
+@utility v-hero-backdrop {
+  @apply bg-dark-purple bg-no-repeat;
+  background-image:
+    url("/pattern-hero-left.svg"), url("/pattern-hero-right.svg");
+  background-position:
+    left -14rem top -0.5rem,
+    right -6rem top 12rem;
+
+  @variant lg {
+    background-position:
+      left -6.25rem top 3rem,
+      right -3rem top 15.75rem;
+  }
+}
+
 @layer base {
   html {
     @apply overflow-y-scroll;
@@ -100,6 +128,7 @@
   }
 
   :focus-visible {
-    @apply outline-2 outline-offset-2 outline-dark-purple;
+    outline: 2px solid var(--focus-ring, var(--color-dark-purple));
+    outline-offset: 2px;
   }
 }

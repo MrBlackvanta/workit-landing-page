@@ -1,4 +1,4 @@
-import { SiteFooter } from "@/components/layout";
+import { SiteFooter, SiteHeader } from "@/components/layout";
 import { SITE_NAME, SITE_URL } from "@/data";
 import type { Metadata, Viewport } from "next";
 import { Manrope } from "next/font/google";
@@ -70,6 +70,7 @@ export default function RootLayout({
       className={`${manrope.variable} ${fraunces.variable} antialiased`}
     >
       <body className="flex min-h-dvh flex-col">
+        <SiteHeader />
         {children}
         <SiteFooter />
       </body>
