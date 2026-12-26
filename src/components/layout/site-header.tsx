@@ -9,12 +9,12 @@ export default function SiteHeader() {
         <Link href="/" aria-label={`${SITE_NAME} home`}>
           <Logo />
         </Link>
-        <Link
+        <a
           href="/#apply"
-          className="border-b-3 border-neon-green text-button hover:text-neon-green"
+          className="border-b-3 border-neon-green text-button v-hover-fade hover:text-neon-green"
         >
           Apply for access
-        </Link>
+        </a>
       </div>
     </header>
   );

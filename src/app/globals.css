@@ -89,8 +89,12 @@
   @apply text-white;
 }
 
+@utility v-hover-fade {
+  @apply motion-safe:transition-[color,background-color] motion-safe:duration-150 motion-safe:ease-out;
+}
+
 @utility v-button {
-  @apply border-2 border-neon-green bg-neon-green px-7.5 py-2.5 text-button-sm text-dark-purple hover:bg-dark-purple hover:text-neon-green md:text-button;
+  @apply border-2 border-neon-green bg-neon-green px-7.5 py-2.5 text-button-sm text-dark-purple v-hover-fade hover:bg-dark-purple hover:text-neon-green md:text-button;
 }
 
 @utility v-hero-backdrop {
@@ -111,6 +115,10 @@
 @layer base {
   html {
     @apply overflow-y-scroll;
+  }
+
+  html:has(a[href*="#"]:hover) {
+    @apply motion-safe:scroll-smooth;
   }
 
   body {

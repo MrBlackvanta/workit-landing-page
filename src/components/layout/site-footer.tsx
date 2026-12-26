@@ -28,7 +28,7 @@ export default function SiteFooter() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={label}
-              className="grid size-12 place-items-center text-greyish-purple hover:text-dark-purple"
+              className="grid size-12 place-items-center text-greyish-purple v-hover-fade hover:text-dark-purple"
             >
               <Icon />
             </a>

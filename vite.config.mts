@@ -35,6 +35,10 @@ export default defineConfig({
         files: ["src/components/icons/logo.tsx"],
         rules: { "jsx-a11y/prefer-tag-over-role": "off" },
       },
+      {
+        files: ["src/components/layout/site-header.tsx"],
+        rules: { "nextjs/no-html-link-for-pages": "off" },
+      },
     ],
   }),
 });
