@@ -1,7 +1,8 @@
 import { SiteFooter } from "@/components/layout";
 import { SITE_NAME, SITE_URL } from "@/data";
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Manrope } from "next/font/google";
+import { Manrope } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
 const manrope = Manrope({
@@ -11,11 +12,13 @@ const manrope = Manrope({
   display: "swap",
 });
 
-const fraunces = Fraunces({
+const fraunces = localFont({
+  src: "../assets/fonts/fraunces-144pt-semibold-latin.woff2",
   variable: "--font-fraunces",
-  subsets: ["latin"],
-  axes: ["opsz"],
+  weight: "600",
+  style: "normal",
   display: "swap",
+  adjustFontFallback: "Times New Roman",
 });
 
 const title = `${SITE_NAME} | Product data analytics`;

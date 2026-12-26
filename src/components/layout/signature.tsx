@@ -1,12 +1,12 @@
 export default function Signature() {
   return (
-    <p className="absolute inset-x-0 bottom-0.5 text-center text-xs">
+    <p className="absolute inset-x-0 bottom-0.5 text-center text-caption text-greyish-purple">
       Coded by{" "}
       <a
         href="https://www.linkedin.com/in/abdelrhman-vanta/"
         target="_blank"
         rel="noopener noreferrer"
-        className="underline underline-offset-2"
+        className="text-dark-purple underline underline-offset-2"
       >
         Abdelrhman Abdelaal
       </a>

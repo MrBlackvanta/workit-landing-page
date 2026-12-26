@@ -4,10 +4,80 @@
 @source not "../**/*.test.ts";
 @source not "../**/*.test.tsx";
 
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-dark-purple: #24053e;
+  --color-greyish-purple: #584d62;
+  --color-very-light-grey: #fcf8ff;
+  --color-neon-green: #44ffa1;
+
+  --text-*: initial;
+  --text-display: 5rem;
+  --text-display--line-height: 1;
+  --text-display--font-weight: 600;
+
+  --text-display-md: 3.75rem;
+  --text-display-md--line-height: 1;
+  --text-display-md--font-weight: 600;
+
+  --text-display-sm: 3rem;
+  --text-display-sm--line-height: 1;
+  --text-display-sm--font-weight: 600;
+
+  --text-heading: 3.5rem;
+  --text-heading--line-height: 1.2;
+  --text-heading--font-weight: 600;
+
+  --text-heading-md: 3rem;
+  --text-heading-md--line-height: 1.2;
+  --text-heading-md--font-weight: 600;
+
+  --text-heading-sm: 2rem;
+  --text-heading-sm--line-height: 1.2;
+  --text-heading-sm--font-weight: 600;
+
+  --text-title: 2rem;
+  --text-title--line-height: 1.2;
+  --text-title--font-weight: 600;
+
+  --text-title-md: 1.75rem;
+  --text-title-md--line-height: 1.2;
+  --text-title-md--font-weight: 600;
+
+  --text-title-sm: 1.5rem;
+  --text-title-sm--line-height: 1.2;
+  --text-title-sm--font-weight: 600;
+
+  --text-number: 1.5rem;
+  --text-number--line-height: 2.5rem;
+  --text-number--font-weight: 600;
+
+  --text-number-sm: 1.25rem;
+  --text-number-sm--line-height: 2.5rem;
+  --text-number-sm--font-weight: 600;
+
+  --text-body: 1.125rem;
+  --text-body--line-height: 2rem;
+
+  --text-body-sm: 1rem;
+  --text-body-sm--line-height: 1.8;
+
+  --text-button: 1.125rem;
+  --text-button--line-height: 2rem;
+  --text-button--font-weight: 700;
+
+  --text-button-sm: 1rem;
+  --text-button-sm--line-height: 1.8;
+  --text-button-sm--font-weight: 700;
+
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1rem;
+}
+
 @theme inline {
   --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
-  --font-display--font-variation-settings: "opsz" 144;
 }
 
 @layer base {
@@ -15,11 +85,21 @@
     @apply overflow-y-scroll;
   }
 
+  body {
+    @apply bg-white text-body-sm text-dark-purple lg:text-body;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+  }
+
   button:not(:disabled) {
     @apply cursor-pointer;
   }
 
   :focus-visible {
-    @apply outline-2 outline-offset-2;
+    @apply outline-2 outline-offset-2 outline-dark-purple;
   }
 }
